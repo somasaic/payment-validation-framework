@@ -1,2 +1,0 @@
-18:58:30 [INFO] validators.confidence_scorer -   m: score=0.85 [REVIEW] signals=['network']
-18:58:30 [INFO] validators.confidence_scorer -   m: score=0.85 [AUTO_ACCEPT] signals=['network']
