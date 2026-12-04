@@ -1,1 +1,0 @@
-00:10:52 [INFO] validators.confidence_scorer -   m: score=0.80 [REVIEW] signals=['network']
