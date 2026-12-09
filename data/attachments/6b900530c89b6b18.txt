@@ -1,0 +1,1 @@
+14:33:59 [INFO] validators.confidence_scorer -   paypal: score=0.35 [AUTO_REJECT] signals=['network']
