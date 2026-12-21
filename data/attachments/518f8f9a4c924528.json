@@ -1,8 +1,0 @@
-{
-    "date": "Sun, 20 Dec 2026 07:49:43 GMT",
-    "server": "uvicorn",
-    "location": "/api/v1/validation-runs/3a702b57-0548-4aae-9515-ba18e275a8ce",
-    "content-length": "435",
-    "content-type": "application/json",
-    "x-request-id": "6b5cdffa-9bdd-4048-9edc-9a079c3b18c4"
-}
